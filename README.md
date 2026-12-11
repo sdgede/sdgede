@@ -42,7 +42,7 @@ current_focus: High-performance Flutter apps and robust web applications
 | | |
 |---|---|
 | <img src="https://api.iconify.design/lucide:smartphone.svg?color=%2338bdf8" height="18" valign="middle"/> **Mobile** | Cross-platform apps with Flutter & Dart: clean architecture, state management, REST API integration |
-| <img src="https://api.iconify.design/lucide:globe.svg?color=%2338bdf8" height="18" valign="middle"/> **Web** | Modern web solutions with Next.js, Laravel, CodeIgniter, and PHP, backed by PostgreSQL, MySQL, or Supabase |
+| <img src="https://api.iconify.design/lucide:globe.svg?color=%2338bdf8" height="18" valign="middle"/> **Web** | Modern web solutions with Next.js, Laravel, and PHP, with **CodeIgniter** as my favorite framework, backed by PostgreSQL, MySQL, or Supabase |
 | <img src="https://api.iconify.design/lucide:zap.svg?color=%2338bdf8" height="18" valign="middle"/> **Philosophy** | Clean, maintainable, efficient code with a strong focus on user experience |
 | <img src="https://api.iconify.design/lucide:book-open.svg?color=%2338bdf8" height="18" valign="middle"/> **Learning** | Software architecture, scalable APIs, modern frontend/backend tooling |
 | <img src="https://api.iconify.design/lucide:message-square.svg?color=%2338bdf8" height="18" valign="middle"/> **Ask me about** | Flutter, Dart, iOS, Next.js, Laravel, CodeIgniter, PostgreSQL, GraphQL, Supabase, and web technologies |
@@ -117,7 +117,8 @@ current_focus: High-performance Flutter apps and robust web applications
   <tr>
     <td><b>Backend & API</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=php,laravel,codeigniter,py,graphql&theme=dark" alt="Backend"/><br/>
+      <img src="https://skillicons.dev/icons?i=php,laravel,py,graphql&theme=dark" alt="Backend"/><br/>
+      <img src="https://img.shields.io/badge/CodeIgniter-Favorite_Framework-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter - Favorite Framework"/><br/>
       <img src="https://img.shields.io/badge/REST_API-38BDF8?style=flat-square" alt="REST API"/>
       <img src="https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger / OpenAPI"/>
     </td>
