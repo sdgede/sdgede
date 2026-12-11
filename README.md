@@ -25,7 +25,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:user.svg?color=%2338bdf8" height="22" valign="middle"/> About Me
+## <img src="assets/icons/user.svg" height="24" valign="middle"/> About Me
 
 I build **fast, clean, and maintainable software**, from cross-platform mobile apps to modern web systems. With 2+ years of hands-on experience in **Flutter & Dart**, I focus on clean architecture, solid state management, and seamless REST API integration. Outside of my day job, I run **[Indra Kreatif](https://indraart.com)**, a web design & development studio that helps businesses look professional online.
 
@@ -41,15 +41,15 @@ current_focus: High-performance Flutter apps and robust web applications
 
 | | |
 |---|---|
-| <img src="https://api.iconify.design/lucide:smartphone.svg?color=%2338bdf8" height="18" valign="middle"/> **Mobile** | Cross-platform apps with Flutter & Dart: clean architecture, state management, REST API integration |
-| <img src="https://api.iconify.design/lucide:globe.svg?color=%2338bdf8" height="18" valign="middle"/> **Web** | Modern web solutions with Next.js, Laravel, and PHP, with **CodeIgniter** as my favorite framework, backed by PostgreSQL, MySQL, or Supabase |
-| <img src="https://api.iconify.design/lucide:zap.svg?color=%2338bdf8" height="18" valign="middle"/> **Philosophy** | Clean, maintainable, efficient code with a strong focus on user experience |
-| <img src="https://api.iconify.design/lucide:book-open.svg?color=%2338bdf8" height="18" valign="middle"/> **Learning** | Software architecture, scalable APIs, modern frontend/backend tooling |
-| <img src="https://api.iconify.design/lucide:message-square.svg?color=%2338bdf8" height="18" valign="middle"/> **Ask me about** | Flutter, Dart, iOS, Next.js, Laravel, CodeIgniter, PostgreSQL, GraphQL, Supabase, and web technologies |
+| <img src="assets/icons/smartphone.svg" height="18" valign="middle"/> **Mobile** | Cross-platform apps with Flutter & Dart: clean architecture, state management, REST API integration |
+| <img src="assets/icons/globe.svg" height="18" valign="middle"/> **Web** | Modern web solutions with Next.js, Laravel, and PHP, with **CodeIgniter** as my favorite framework, backed by PostgreSQL, MySQL, or Supabase |
+| <img src="assets/icons/zap.svg" height="18" valign="middle"/> **Philosophy** | Clean, maintainable, efficient code with a strong focus on user experience |
+| <img src="assets/icons/book-open.svg" height="18" valign="middle"/> **Learning** | Software architecture, scalable APIs, modern frontend/backend tooling |
+| <img src="assets/icons/message-square.svg" height="18" valign="middle"/> **Ask me about** | Flutter, Dart, iOS, Next.js, Laravel, CodeIgniter, PostgreSQL, GraphQL, Supabase, and web technologies |
 
 ---
 
-## <img src="https://api.iconify.design/lucide:briefcase.svg?color=%2338bdf8" height="22" valign="middle"/> Indra Kreatif — Web Design & Development Studio
+## <img src="assets/icons/briefcase.svg" height="24" valign="middle"/> Indra Kreatif — Web Design & Development Studio
 
 <p align="center">
   <a href="https://indraart.com">
@@ -62,15 +62,15 @@ current_focus: High-performance Flutter apps and robust web applications
 <table align="center">
   <tr>
     <td width="33%" valign="top">
-      <h4><img src="https://api.iconify.design/lucide:layout.svg?color=%2338bdf8" height="18" valign="middle"/> Web Design</h4>
+      <h4><img src="assets/icons/layout.svg" height="20" valign="middle"/> Web Design</h4>
       41 ready-to-order themes, from minimalist to motion-driven, parallax, and editorial. Pick a style, then tailor it to your brand.
     </td>
     <td width="33%" valign="top">
-      <h4><img src="https://api.iconify.design/lucide:code-2.svg?color=%2338bdf8" height="18" valign="middle"/> Web Development</h4>
+      <h4><img src="assets/icons/code.svg" height="20" valign="middle"/> Web Development</h4>
       Landing pages to multi-page sites, with authentication and an admin panel so you can manage content without touching code.
     </td>
     <td width="33%" valign="top">
-      <h4><img src="https://api.iconify.design/lucide:pen-tool.svg?color=%2338bdf8" height="18" valign="middle"/> Logo & Graphic Design</h4>
+      <h4><img src="assets/icons/pen-tool.svg" height="20" valign="middle"/> Logo & Graphic Design</h4>
       Visual identity that matches your website: logo, branding, and graphic assets.
     </td>
   </tr>
@@ -93,7 +93,7 @@ current_focus: High-performance Flutter apps and robust web applications
 
 ---
 
-## <img src="https://api.iconify.design/lucide:layers.svg?color=%2338bdf8" height="22" valign="middle"/> Tech Stack & Skills
+## <img src="assets/icons/layers.svg" height="24" valign="middle"/> Tech Stack & Skills
 
 <table>
   <tr>
@@ -155,7 +155,7 @@ current_focus: High-performance Flutter apps and robust web applications
 
 ---
 
-## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=%2338bdf8" height="22" valign="middle"/> GitHub Analytics & Activity
+## <img src="assets/icons/chart.svg" height="24" valign="middle"/> GitHub Analytics & Activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sdgede&theme=tokyonight" alt="GitHub Stats" />
@@ -169,7 +169,7 @@ current_focus: High-performance Flutter apps and robust web applications
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-commit.svg?color=%2338bdf8" height="22" valign="middle"/> Contribution Activity
+## <img src="assets/icons/git-commit.svg" height="24" valign="middle"/> Contribution Activity
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sdgede/sdgede/output/snake.svg" alt="Snake eating my commits" width="100%"/>
@@ -177,7 +177,7 @@ current_focus: High-performance Flutter apps and robust web applications
 
 ---
 
-## <img src="https://api.iconify.design/lucide:handshake.svg?color=%2338bdf8" height="22" valign="middle"/> Let's Work Together
+## <img src="assets/icons/handshake.svg" height="24" valign="middle"/> Let's Work Together
 
 Open to **freelance projects**, **open-source contributions**, and **collaborations**. Need a website for your business? Let's build something people remember.
 
@@ -193,3 +193,4 @@ Open to **freelance projects**, **open-source contributions**, and **collaborati
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=100&section=footer" width="100%" alt="Footer"/>
 </p>
+
